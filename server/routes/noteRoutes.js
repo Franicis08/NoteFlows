@@ -1,0 +1,12 @@
+import { Router } from "express";
+import requireAuth from "../middleware/auth.js";
+import { uploadImages } from "../middleware/upload.js";
+import { listNotes, getNote, createNote, updateNote, deleteNote } from "../controllers/noteController.js";
+const router = Router();
+router.use(requireAuth);
+router.get("/", listNotes);
+router.post("/", uploadImages.array("images", 5), createNote);
+router.get("/:id", getNote);
+router.patch("/:id", uploadImages.array("images", 5), updateNote);
+router.delete("/:id", deleteNote);
+export default router;

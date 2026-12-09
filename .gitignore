@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables / secrets (keep example templates)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.tmp
+*.bak
+*.swp
+
+# Local uploads, backups, and private material
+uploads/
+backups/
+private/
+private-documents/
+documents/private/
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Personal/office documents - keep private files out of the repository
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

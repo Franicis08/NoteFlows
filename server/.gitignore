@@ -1,0 +1,10 @@
+# Server-local generated files
+node_modules/
+.env
+.env.*
+!.env.example
+logs/
+*.log
+dist/
+build/
+.DS_Store
